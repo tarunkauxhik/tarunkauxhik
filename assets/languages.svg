@@ -14,12 +14,12 @@
 <rect width="495" height="195" rx="6" fill="#0D1117"/>
 <text x="25" y="35" class="title fade">Languages Across My Repos</text>
 <rect x="25" y="55" width="445" height="10" rx="5" fill="#21262D"/>
-<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="279.31" height="10" fill="#3178c6"/><rect x="304.31" y="55" width="127.93" height="10" fill="#3572A5"/><rect x="432.24" y="55" width="15.45" height="10" fill="#336790"/><rect x="447.69" y="55" width="12.57" height="10" fill="#663399"/><rect x="460.26" y="55" width="9.16" height="10" fill="#f1e05a"/><rect x="469.42" y="55" width="0.36" height="10" fill="#384d54"/><rect x="469.78" y="55" width="0.22" height="10" fill="#e34c26"/></g></g>
+<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="278.97" height="10" fill="#3178c6"/><rect x="303.97" y="55" width="127.77" height="10" fill="#3572A5"/><rect x="431.75" y="55" width="15.43" height="10" fill="#336790"/><rect x="447.17" y="55" width="12.56" height="10" fill="#663399"/><rect x="459.73" y="55" width="9.45" height="10" fill="#f1e05a"/><rect x="469.18" y="55" width="0.36" height="10" fill="#384d54"/><rect x="469.54" y="55" width="0.24" height="10" fill="#00ADD8"/><rect x="469.78" y="55" width="0.22" height="10" fill="#e34c26"/></g></g>
 
   <g class="fade" style="animation-delay:300ms" transform="translate(25,92)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
     <text x="16" y="0" class="label">TypeScript</text>
-    <text x="200" y="0" class="muted" text-anchor="end">62.8%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">62.7%</text>
   </g>
   <g class="fade" style="animation-delay:390ms" transform="translate(255,92)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
@@ -47,6 +47,11 @@
     <text x="200" y="0" class="muted" text-anchor="end">0.1%</text>
   </g>
   <g class="fade" style="animation-delay:840ms" transform="translate(25,158)">
+    <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
+    <text x="16" y="0" class="label">Go</text>
+    <text x="200" y="0" class="muted" text-anchor="end">0.1%</text>
+  </g>
+  <g class="fade" style="animation-delay:930ms" transform="translate(255,158)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
     <text x="16" y="0" class="label">HTML</text>
     <text x="200" y="0" class="muted" text-anchor="end">0.0%</text>
