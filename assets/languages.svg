@@ -14,22 +14,22 @@
 <rect width="495" height="195" rx="6" fill="#0D1117"/>
 <text x="25" y="35" class="title fade">Languages Across My Repos</text>
 <rect x="25" y="55" width="445" height="10" rx="5" fill="#21262D"/>
-<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="268.00" height="10" fill="#3178c6"/><rect x="293.00" y="55" width="121.90" height="10" fill="#3572A5"/><rect x="414.90" y="55" width="17.00" height="10" fill="#00ADD8"/><rect x="431.90" y="55" width="15.31" height="10" fill="#336790"/><rect x="447.20" y="55" width="12.10" height="10" fill="#663399"/><rect x="459.31" y="55" width="9.13" height="10" fill="#f1e05a"/><rect x="468.43" y="55" width="0.87" height="10" fill="#89e051"/><rect x="469.30" y="55" width="0.49" height="10" fill="#384d54"/><rect x="469.79" y="55" width="0.21" height="10" fill="#e34c26"/></g></g>
+<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="264.48" height="10" fill="#3178c6"/><rect x="289.48" y="55" width="118.96" height="10" fill="#3572A5"/><rect x="408.44" y="55" width="22.69" height="10" fill="#00ADD8"/><rect x="431.14" y="55" width="14.94" height="10" fill="#336790"/><rect x="446.07" y="55" width="11.81" height="10" fill="#663399"/><rect x="457.88" y="55" width="9.13" height="10" fill="#f1e05a"/><rect x="467.01" y="55" width="2.03" height="10" fill="#89e051"/><rect x="469.04" y="55" width="0.76" height="10" fill="#384d54"/><rect x="469.80" y="55" width="0.20" height="10" fill="#e34c26"/></g></g>
 
   <g class="fade" style="animation-delay:300ms" transform="translate(25,92)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
     <text x="16" y="0" class="label">TypeScript</text>
-    <text x="200" y="0" class="muted" text-anchor="end">60.2%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">59.4%</text>
   </g>
   <g class="fade" style="animation-delay:390ms" transform="translate(255,92)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
     <text x="16" y="0" class="label">Python</text>
-    <text x="200" y="0" class="muted" text-anchor="end">27.4%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">26.7%</text>
   </g>
   <g class="fade" style="animation-delay:480ms" transform="translate(25,114)">
     <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
     <text x="16" y="0" class="label">Go</text>
-    <text x="200" y="0" class="muted" text-anchor="end">3.8%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">5.1%</text>
   </g>
   <g class="fade" style="animation-delay:570ms" transform="translate(255,114)">
     <circle cx="5" cy="-4" r="5" fill="#336790"/>
@@ -49,12 +49,12 @@
   <g class="fade" style="animation-delay:840ms" transform="translate(25,158)">
     <circle cx="5" cy="-4" r="5" fill="#89e051"/>
     <text x="16" y="0" class="label">Shell</text>
-    <text x="200" y="0" class="muted" text-anchor="end">0.2%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">0.5%</text>
   </g>
   <g class="fade" style="animation-delay:930ms" transform="translate(255,158)">
     <circle cx="5" cy="-4" r="5" fill="#384d54"/>
     <text x="16" y="0" class="label">Dockerfile</text>
-    <text x="200" y="0" class="muted" text-anchor="end">0.1%</text>
+    <text x="200" y="0" class="muted" text-anchor="end">0.2%</text>
   </g>
   <g class="fade" style="animation-delay:1020ms" transform="translate(25,180)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
