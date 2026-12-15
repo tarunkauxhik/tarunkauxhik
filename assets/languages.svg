@@ -14,7 +14,7 @@
 <rect width="495" height="195" rx="6" fill="#0D1117"/>
 <text x="25" y="35" class="title fade">Languages Across My Repos</text>
 <rect x="25" y="55" width="445" height="10" rx="5" fill="#21262D"/>
-<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="262.67" height="10" fill="#3178c6"/><rect x="287.67" y="55" width="109.67" height="10" fill="#3572A5"/><rect x="397.34" y="55" width="31.16" height="10" fill="#00ADD8"/><rect x="428.50" y="55" width="13.77" height="10" fill="#336790"/><rect x="442.27" y="55" width="10.96" height="10" fill="#663399"/><rect x="453.24" y="55" width="10.68" height="10" fill="#f1e05a"/><rect x="463.92" y="55" width="4.87" height="10" fill="#89e051"/><rect x="468.78" y="55" width="0.99" height="10" fill="#384d54"/><rect x="469.77" y="55" width="0.23" height="10" fill="#e34c26"/></g></g>
+<g clip-path="url(#round)"><g class="bar"><rect x="25.00" y="55" width="262.77" height="10" fill="#3178c6"/><rect x="287.77" y="55" width="109.49" height="10" fill="#3572A5"/><rect x="397.25" y="55" width="31.32" height="10" fill="#00ADD8"/><rect x="428.57" y="55" width="13.75" height="10" fill="#336790"/><rect x="442.32" y="55" width="10.95" height="10" fill="#663399"/><rect x="453.27" y="55" width="10.66" height="10" fill="#f1e05a"/><rect x="463.93" y="55" width="4.86" height="10" fill="#89e051"/><rect x="468.79" y="55" width="0.98" height="10" fill="#384d54"/><rect x="469.77" y="55" width="0.23" height="10" fill="#e34c26"/></g></g>
 
   <g class="fade" style="animation-delay:300ms" transform="translate(25,92)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
